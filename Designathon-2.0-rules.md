@@ -1,4 +1,4 @@
-# Designothon 2.0
+# Designathon 2.0
 ## Requirements
 
 ### Roles
