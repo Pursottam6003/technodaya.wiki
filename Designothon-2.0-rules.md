@@ -9,6 +9,7 @@
 	- **The job:** To design the bimonthly magazine from the draft generated on Technodaya portal and generate PDF.
 	- **Prerequisites:** Canva, Microsoft Office Word/Illustrator
 ### Eligibility
+* Only students from NIT Arunachal Pradesh can participate.
 * All students from B.Tech 1st, 2nd and 3rd year are eligible.
 * Students must participate in a **team size of three**.
 * Team should consist of **two developers** and **one designer**.
