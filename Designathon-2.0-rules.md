@@ -1,4 +1,4 @@
-# Designathon 2.0
+# Rules and regulations
 ## Requirements
 
 ### Roles
