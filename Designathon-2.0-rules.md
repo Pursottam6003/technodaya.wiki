@@ -27,5 +27,7 @@
 2. **Technical interview**
 	* Shortlisted candidates from the open source round will appear for the Technical interview.
 
+> Don't know how to contribute to open source? No worries. Contact us and we'll guide you.
+
 #### Designer role
 Designers will be given draft links of last issue from which they will create magazine design using tools like Canva, Adobe Illustrator, Microsoft Office Word etc.
