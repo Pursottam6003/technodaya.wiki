@@ -21,6 +21,6 @@ npm run dev
 Open the browser and visit [localhost:3000](http://localhost:3000) to see the project running.
 
 ## Authentication
-Credentials for the admin user:
+Credentials for the admin user:  
 Username: `tripathics17@gmail.com`  
 Password: `admin123`
