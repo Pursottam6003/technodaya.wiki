@@ -4,7 +4,7 @@
 ```shell
 git clone https://github.com/<username>/technodaya.git
 ```
-Replace <username> with your GitHub username. 
+Replace `<username>` with your GitHub username. 
 * Change directory into the project
 ```shell
 cd technodaya
