@@ -6,3 +6,7 @@ Your task is to design PDF magazine using any tools like Canva, Figma, Illustrat
 * Use the web magazine to design the PDF magazine.
 
 > **Note:** Keep the activity descriptions and order of activities same as the web magazine
+
+## Logos
+![Technodaya black](https://raw.githubusercontent.com/Pursottam6003/technodaya/main/public/images/logo/technodaya-logo.png)
+![Technodaya white](https://raw.githubusercontent.com/Pursottam6003/technodaya/main/public/images/logo/technodaya-logo-white.png)
